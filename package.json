@@ -1,0 +1,30 @@
+{
+  "name": "shopping-cart-design-patterns",
+  "version": "1.0.0",
+  "description": "Introduction to Design Patterns and Procedural Programming - Shopping Cart Exercise",
+  "main": "refactored/shoppingCart.js",
+  "scripts": {
+    "procedural": "node procedural/shoppingCart.js",
+    "refactored": "node refactored/shoppingCart.js",
+    "compare": "echo '=== Procedural Version ===' && npm run procedural && echo '\n\n=== Module Pattern Version ===' && npm run refactored"
+  },
+  "keywords": [
+    "design-patterns",
+    "procedural-programming",
+    "module-pattern",
+    "javascript",
+    "shopping-cart",
+    "encapsulation",
+    "refactoring"
+  ],
+  "author": "Student",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YOUR_USERNAME/shopping-cart-design-patterns"
+  },
+  "devDependencies": {},
+  "engines": {
+    "node": ">=12.0.0"
+  }
+}
